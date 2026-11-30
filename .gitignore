@@ -1,0 +1,9 @@
+# إعدادات محلية لا تُرفع
+config.local.php
+vendor/
+
+# نظام وسجلات
+.DS_Store
+Thumbs.db
+*.log
+*.bak
